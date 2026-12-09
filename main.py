@@ -11,8 +11,11 @@ Usage:
 
 import os
 
-# The whole submission is one fixed string, kept as a literal instead of
-# assembled at runtime, so every run writes byte-for-byte the same text.
+# The joke turns on the rating itself: the mailman is the dog's favourite
+# daily event on every dog measure (a new smell, the doorbell, a visit),
+# yet he only earns one star, because the one thing a dog wants from a
+# visitor is a belly rub and he never stays for one. The review praises
+# the visit and sentences the goodbye in the same breath.
 ENTRY = (
     "One star for the mailman: he smells like adventure, rings my bell "
     "every day, and has never once stayed for a belly rub."
